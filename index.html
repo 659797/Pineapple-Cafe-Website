@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pineapple Café – delicious food, refreshing drinks and tropical vibes. Explore our menu and order online.">
+    <meta name="theme-color" content="#234B35">
+    <title>Pineapple Café | Fresh Taste. Tropical Vibes.</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header" id="header">
+    <nav class="navbar container">
+        <a href="#home" class="logo">
+            <span class="logo-icon">🍍</span>
+            <span>PINEAPPLE<span class="logo-small">CAFÉ</span></span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="nav-order-btn" id="navOrderBtn">Order Now ↗</button>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+        <span class="eyebrow hero-eyebrow">WELCOME TO PINEAPPLE CAFÉ</span>
+        <h1>Fresh Taste.<br><span>Tropical Vibes.</span></h1>
+        <p>Good food, refreshing drinks and beautiful moments. Your next favourite café experience starts here.</p>
+        <div class="hero-buttons">
+            <a href="#menu" class="btn btn-yellow">Explore Our Menu ↗</a>
+            <a href="#about" class="btn btn-outline">Discover Our Story</a>
+        </div>
+        <div class="hero-note"><span>✳</span> Made with love. Served fresh.</div>
+    </div>
+    <div class="hero-bottom">
+        <span>GOOD FOOD · GOOD MOOD · GOOD TIMES</span>
+        <span>SCROLL TO EXPLORE ↓</span>
+    </div>
+</section>
+
+<section class="highlights">
+    <div class="container highlight-grid">
+        <div class="highlight-item"><span>🥗</span><div><strong>Fresh Ingredients</strong><small>Quality in every bite</small></div></div>
+        <div class="highlight-item"><span>☕</span><div><strong>Made with Love</strong><small>Prepared fresh for you</small></div></div>
+        <div class="highlight-item"><span>🌴</span><div><strong>Tropical Atmosphere</strong><small>A place to unwind</small></div></div>
+    </div>
+</section>
+
+<section class="section menu-section" id="menu">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">TASTE SOMETHING AMAZING</span>
+            <h2>Our Delicious <span>Menu</span></h2>
+            <p>From satisfying meals to refreshing drinks, there's something for everyone.</p>
+        </div>
+
+        <div class="menu-categories" id="menuCategories">
+            <button class="category-btn active" data-category="All">All Items</button>
+            <button class="category-btn" data-category="Burgers">Burgers</button>
+            <button class="category-btn" data-category="Pizza">Pizza</button>
+            <button class="category-btn" data-category="Meals">Meals</button>
+            <button class="category-btn" data-category="Desserts">Desserts</button>
+            <button class="category-btn" data-category="Drinks">Drinks</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+
+        <div class="menu-footer">
+            <p>Sample menu and prices in Sri Lankan Rupees (LKR).</p>
+            <button class="btn btn-green" id="viewCartBtn">View Your Order <span id="cartCount">0</span></button>
+        </div>
+    </div>
+</section>
+
+<section class="promo-section">
+    <div class="container promo-content">
+        <div>
+            <span class="eyebrow">YOUR HAPPY PLACE</span>
+            <h2>A little tropical<br>escape in every visit.</h2>
+            <p>Come for the food. Stay for the vibes.</p>
+            <a href="#contact" class="btn btn-yellow">Visit Our Café ↗</a>
+        </div>
+        <div class="promo-decoration">🍍</div>
+    </div>
+</section>
+
+<section class="section gallery-section" id="gallery">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">A GLIMPSE OF OUR WORLD</span>
+            <h2>Moments at <span>Pineapple Café</span></h2>
+            <p>Good food tastes even better in a beautiful atmosphere.</p>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item gallery-large"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85" alt="Restaurant interior" loading="lazy"><span>Our Atmosphere</span></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=85" alt="Burger" loading="lazy"><span>Freshly Made</span></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=85" alt="Iced coffee" loading="lazy"><span>Refreshing Drinks</span></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=85" alt="Pizza" loading="lazy"><span>Made to Enjoy</span></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=85" alt="Chocolate cake" loading="lazy"><span>Sweet Moments</span></div>
+        </div>
+    </div>
+</section>
+
+<section class="section about-section" id="about">
+    <div class="container about-grid">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1000&q=85" alt="Café interior" loading="lazy">
+            <div class="image-label">A TASTE OF THE TROPICS 🍍</div>
+        </div>
+        <div class="about-content">
+            <span class="eyebrow">OUR STORY</span>
+            <h2>More than just a <span>café.</span></h2>
+            <p>Welcome to Pineapple Café, a place inspired by tropical flavours, warm hospitality and the joy of sharing good food.</p>
+            <p>Whether you're meeting friends, enjoying a coffee, or treating yourself to something delicious, we want every visit to feel special.</p>
+            <div class="about-points">
+                <div><span>✓</span> Freshly prepared food</div>
+                <div><span>✓</span> Delicious food and drinks</div>
+                <div><span>✓</span> Relaxed tropical atmosphere</div>
+            </div>
+            <a href="#menu" class="btn btn-green">Explore Our Menu ↗</a>
+        </div>
+    </div>
+</section>
+
+<section class="section testimonials-section" id="testimonials">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">THE PINEAPPLE EXPERIENCE</span>
+            <h2>Moments Worth <span>Sharing.</span></h2>
+            <p>A preview of how customer feedback could appear on the website.</p>
+        </div>
+        <div class="demo-notice">Demo content: these are sample review cards, not real customer testimonials.</div>
+        <div class="testimonial-grid">
+            <article class="testimonial-card"><div class="stars">★★★★★</div><p>"A lovely place to enjoy good food and spend time with friends. Looking forward to visiting!"</p><div class="review-person"><div class="review-avatar">G</div><div><strong>Guest Example 01</strong><small>Sample review</small></div></div></article>
+            <article class="testimonial-card"><div class="stars">★★★★★</div><p>"The tropical café concept looks amazing. The menu has something for everyone."</p><div class="review-person"><div class="review-avatar">G</div><div><strong>Guest Example 02</strong><small>Sample review</small></div></div></article>
+            <article class="testimonial-card"><div class="stars">★★★★★</div><p>"A beautiful concept with a welcoming atmosphere and refreshing drink options."</p><div class="review-person"><div class="review-avatar">G</div><div><strong>Guest Example 03</strong><small>Sample review</small></div></div></article>
+        </div>
+    </div>
+</section>
+
+<section class="section faq-section" id="faq">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">NEED TO KNOW MORE?</span>
+            <h2>Frequently Asked <span>Questions.</span></h2>
+        </div>
+        <div class="faq-list">
+            <details class="faq-item"><summary>How can I place an order?</summary><p>Add your favourite items to the cart, enter your details and select the WhatsApp ordering option.</p></details>
+            <details class="faq-item"><summary>Are the menu prices final?</summary><p>No. The current menu and prices are sample content and will be confirmed before launch.</p></details>
+            <details class="faq-item"><summary>Can I pay online?</summary><p>Online payment is not currently enabled. Payment methods will be confirmed when the ordering system is finalised.</p></details>
+            <details class="faq-item"><summary>Do you offer delivery?</summary><p>Delivery availability and service areas have not yet been confirmed. Please contact the café for updates.</p></details>
+            <details class="faq-item"><summary>Where is Pineapple Café located?</summary><p>The café location is yet to be confirmed. This website currently represents a business concept.</p></details>
+        </div>
+    </div>
+</section>
+
+<section class="social-section">
+    <div class="container social-content">
+        <span class="eyebrow">FOLLOW OUR JOURNEY</span>
+        <h2>Let's Get <span>Social.</span></h2>
+        <p>Follow Pineapple Café for updates, menu highlights and tropical inspiration.</p>
+        <div class="social-links">
+            <a href="#" id="instagramLink" class="social-link" target="_blank" rel="noopener noreferrer">◎ Instagram ↗</a>
+            <a href="#" id="facebookLink" class="social-link" target="_blank" rel="noopener noreferrer">f Facebook ↗</a>
+        </div>
+        <small class="social-note">Official social profile links will be added later.</small>
+    </div>
+</section>
+
+<section class="section contact-section" id="contact">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">WE'D LOVE TO HEAR FROM YOU</span>
+            <h2>Let's Get <span>Connected.</span></h2>
+            <p>Have a question or want to place an order? Get in touch.</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-card"><span class="contact-icon">📍</span><h3>Find Us</h3><p>Sri Lanka</p><small>Our café address will be added here.</small></div>
+            <div class="contact-card"><span class="contact-icon">💬</span><h3>WhatsApp</h3><p>Chat with us</p><small>Send us your questions and orders.</small><a class="text-link" id="contactWhatsApp" href="#">Message Us ↗</a></div>
+            <div class="contact-card"><span class="contact-icon">🕒</span><h3>Opening Hours</h3><p>To be confirmed</p><small>Official opening hours will be added here.</small></div>
+        </div>
+
+        <div class="contact-banner">
+            <div><span class="eyebrow">CRAVING SOMETHING DELICIOUS?</span><h2>Your next favourite meal is just a message away.</h2></div>
+            <button class="btn btn-yellow" id="contactOrderBtn">Start Your Order ↗</button>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-main">
+        <div class="footer-brand">
+            <a href="#home" class="logo footer-logo"><span class="logo-icon">🍍</span><span>PINEAPPLE<span class="logo-small">CAFÉ</span></span></a>
+            <p>Fresh Taste. Tropical Vibes.</p>
+            <p class="footer-description">A tropical café concept built around good food, refreshing drinks and beautiful moments.</p>
+        </div>
+        <div class="footer-column"><h3>Explore</h3><a href="#home">Home</a><a href="#menu">Our Menu</a><a href="#gallery">Gallery</a><a href="#about">About Us</a></div>
+        <div class="footer-column"><h3>Information</h3><a href="#testimonials">Reviews</a><a href="#faq">FAQs</a><a href="#contact">Contact</a><a href="#menu">Order Now</a></div>
+        <div class="footer-column"><h3>Connect</h3><a href="#" id="footerInstagram">Instagram ↗</a><a href="#" id="footerFacebook">Facebook ↗</a><a href="#" id="footerWhatsApp">WhatsApp ↗</a></div>
+    </div>
+    <div class="footer-bottom container">
+        <small>© <span id="currentYear"></span> Pineapple Café. All rights reserved.</small>
+        <small class="concept-note">Concept website – sample menu and business information.</small>
+    </div>
+</footer>
+
+<a class="floating-whatsapp" id="floatingWhatsApp" href="#" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">☏</a>
+<button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+
+<div class="cart-backdrop" id="cartBackdrop"></div>
+
+<aside class="cart-drawer" id="cartDrawer" aria-label="Your order" aria-hidden="true">
+    <div class="cart-header">
+        <div><span class="eyebrow">PINEAPPLE CAFÉ</span><h2>Your Order</h2></div>
+        <button class="close-cart" id="closeCartBtn" aria-label="Close cart">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+        <p class="empty-cart">Your cart is empty. Let's add something delicious! 🍍</p>
+    </div>
+
+    <div class="cart-summary">
+        <div class="cart-total"><span>Subtotal</span><strong id="cartTotal">LKR 0</strong></div>
+
+        <form id="checkoutForm" class="checkout-form">
+            <h3>Customer Details</h3>
+
+            <label for="customerName">Full Name *</label>
+            <input type="text" id="customerName" name="customerName" placeholder="Enter your full name" maxlength="70" autocomplete="name" required>
+
+            <label for="customerPhone">Contact Number *</label>
+            <input type="tel" id="customerPhone" name="customerPhone" placeholder="e.g. 0771234567" maxlength="15" autocomplete="tel" required>
+
+            <h3>Order Method</h3>
+
+            <div class="order-type-options">
+                <label class="order-type-card">
+                    <input type="radio" name="orderType" value="Pickup" checked>
+                    <span>🏃 Pickup</span>
+                    <small>Collect your order</small>
+                </label>
+                <label class="order-type-card">
+                    <input type="radio" name="orderType" value="Delivery">
+                    <span>🛵 Delivery</span>
+                    <small>Deliver to an address</small>
+                </label>
+            </div>
+
+            <div id="deliveryFields" class="delivery-fields hidden">
+                <label for="deliveryAddress">Delivery Address *</label>
+                <textarea id="deliveryAddress" name="deliveryAddress" rows="3" placeholder="House number, street, town and nearby landmark" maxlength="300"></textarea>
+
+                <label for="deliveryArea">City / Area *</label>
+                <input type="text" id="deliveryArea" name="deliveryArea" placeholder="Enter your city or area" maxlength="80">
+
+                <p class="form-hint">Delivery availability and charges must be confirmed by the café.</p>
+            </div>
+
+            <label for="preferredTime">Preferred Time (optional)</label>
+            <input type="text" id="preferredTime" name="preferredTime" placeholder="e.g. 6:30 PM" maxlength="40">
+
+            <label for="paymentMethod">Preferred Payment Method</label>
+            <select id="paymentMethod" name="paymentMethod">
+                <option value="Cash (confirm with café)">Cash (confirm with café)</option>
+                <option value="Card (subject to availability)">Card (subject to availability)</option>
+                <option value="Bank transfer (confirm with café)">Bank transfer (confirm with café)</option>
+            </select>
+
+            <label for="orderNotes">Special Instructions (optional)</label>
+            <textarea id="orderNotes" name="orderNotes" rows="3" maxlength="300" placeholder="Example: No onions, less spicy, extra sauce..."></textarea>
+
+            <div class="checkout-total">
+                <span>Order Subtotal</span>
+                <strong id="checkoutTotal">LKR 0</strong>
+            </div>
+
+            <button type="submit" class="btn btn-green checkout-btn" id="checkoutBtn">
+                Review & Send Order on WhatsApp ↗
+            </button>
+
+            <small class="checkout-disclaimer">Your order will be sent to WhatsApp for confirmation. This website does not process payments.</small>
+        </form>
+    </div>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
